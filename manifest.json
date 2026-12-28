@@ -1,0 +1,9 @@
+{
+  "name": "WargaTerpadu — Sistem Manajemen RT/RW",
+  "short_name": "WargaTerpadu",
+  "start_url": "./BUKA%20APLIKASI.html",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#123b36",
+  "description": "Administrasi warga, iuran, kas, kegiatan, dan layanan RT/RW."
+}

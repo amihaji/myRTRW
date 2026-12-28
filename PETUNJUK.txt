@@ -1,0 +1,10 @@
+WARGATERPADU — RT/RW
+
+1. Ekstrak ZIP.
+2. Buka BUKA APLIKASI.html.
+3. Masuk memakai akun awal yang tertera di README.
+4. Ganti identitas wilayah di Pengaturan.
+5. Tambahkan akun pengurus, warga, dan data operasional.
+6. Unduh backup berkala dari Pengaturan.
+
+Aplikasi menyimpan data lokal pada browser/perangkat. Penyimpanan lampiran dan sinkronisasi tidak dibagikan antarperangkat.
